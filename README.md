@@ -1,8 +1,7 @@
 # AI for Sustainable Energy Transition
 
 **Day-ahead solar forecasting, carbon-aware EV charging, and school heating audits with Python**
-
-[Open the Jupyter notebook](./AI_transition_lab4_completed.ipynb)
+[Open the Jupyter notebook](./notebook/AI_transition_lab4_completed.ipynb)
 
 How much is a better solar forecast worth? When should an EV depot charge to cut emissions? How much energy did an AI heating platform save after accounting for a warmer winter?
 
